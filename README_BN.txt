@@ -1,0 +1,1 @@
+Quotex OTC Free Signal Bot. Render Environment Variables-এ OTCHARTS_API_KEY যোগ করবেন। GitHub-এ API Key কখনো রাখবেন না। Free plan-এ live stream নেই; Analyze বোতামে একবার করে candle data request হবে। এটি trade execute করে না এবং signal নিশ্চিত নয়।

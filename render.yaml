@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: quotex-otc-free-signal
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --timeout 60
+    envVars:
+      - key: OTCHARTS_API_KEY
+        sync: false
